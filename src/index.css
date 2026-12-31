@@ -1,0 +1,233 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-deep: #062C1B;
+  --color-emerald-royal: #0B3B24;
+  --color-emerald-soft: #124E32;
+  --color-ivory: #FCFBF7;
+  --color-cream: #F7F3E9;
+  --color-cream-warm: #EFE8D8;
+  --color-gold: #C9A24B;
+  --color-gold-light: #E2C275;
+  --color-gold-pale: #F4E6C1;
+  --color-gold-deep: #9A782C;
+  --color-ink-emerald: #172A20;
+  --color-ink-muted: #526157;
+
+  --font-script: "Great Vibes", cursive;
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-arabic: "Amiri", "Traditional Arabic", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FCFBF7;
+  }
+
+  body {
+    font-family: var(--font-serif);
+    background-color: #FCFBF7;
+    color: #172A20;
+    overflow-x: hidden;
+  }
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+.font-display-serif {
+  font-family: var(--font-display);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.text-gold-foil {
+  background: linear-gradient(
+    135deg,
+    #775716 0%,
+    #A98127 28%,
+    #CEAA4A 50%,
+    #9C7420 74%,
+    #705012 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gold-bright {
+  background: linear-gradient(
+    135deg,
+    #D6B25E 0%,
+    #F6E6B8 38%,
+    #C9A24B 68%,
+    #EAD08B 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Silk curtain pleated champagne-gold sheen */
+.silk-curtain-left {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #8D6B28 0px,
+      #C9A24B 22px,
+      #F1DC9E 46px,
+      #E2C275 64px,
+      #A47E30 92px,
+      #D9B664 118px,
+      #8D6B28 144px
+    );
+  box-shadow: inset -18px 0 40px rgba(6, 44, 27, 0.35), inset 0 0 80px rgba(255, 248, 224, 0.16);
+}
+
+.silk-curtain-right {
+  background:
+    repeating-linear-gradient(
+      270deg,
+      #8D6B28 0px,
+      #C9A24B 22px,
+      #F1DC9E 46px,
+      #E2C275 64px,
+      #A47E30 92px,
+      #D9B664 118px,
+      #8D6B28 144px
+    );
+  box-shadow: inset 18px 0 40px rgba(6, 44, 27, 0.35), inset 0 0 80px rgba(255, 248, 224, 0.16);
+}
+
+/* Subtle emerald damask pattern tile (pure encoded SVG data URI) */
+.bg-emerald-damask {
+  background-color: #07311E;
+  background-image:
+    radial-gradient(ellipse at 50% 35%, rgba(16, 78, 49, 0.65) 0%, rgba(6, 44, 27, 0.96) 72%),
+    url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-opacity='0.14' stroke-width='0.9'%3E%3Cpath d='M60 8 C72 24 88 30 100 44 C88 58 72 64 60 80 C48 64 32 58 20 44 C32 30 48 24 60 8Z'/%3E%3Cpath d='M60 18 C68 30 78 35 88 44 C78 53 68 58 60 70 C52 58 42 53 32 44 C42 35 52 30 60 18Z'/%3E%3Ccircle cx='60' cy='44' r='6'/%3E%3Cpath d='M60 80 C66 94 74 102 82 112 M60 80 C54 94 46 102 38 112'/%3E%3Cpath d='M0 100 C16 90 22 76 20 60 M120 100 C104 90 98 76 100 60'/%3E%3Cpath d='M0 20 C16 30 22 44 20 60 M120 20 C104 30 98 44 100 60'/%3E%3Ccircle cx='0' cy='60' r='5'/%3E%3Ccircle cx='120' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: cover, 120px 120px;
+}
+
+.bg-ivory-texture {
+  background-color: #FCFBF7;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(226, 194, 117, 0.14) 0%, transparent 55%),
+    radial-gradient(ellipse at 50% 100%, rgba(201, 162, 75, 0.10) 0%, transparent 55%),
+    url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23C9A24B' fill-opacity='0.045'%3E%3Cpath d='M40 0l2.5 10L40 20l-2.5-10zM0 40l10-2.5L20 40l-10 2.5zM80 40l-10-2.5L60 40l10 2.5zM40 80l2.5-10L40 60l-2.5 10z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@keyframes gold-dust-float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: var(--p-opacity, 0.55);
+  }
+  80% {
+    opacity: var(--p-opacity, 0.45);
+  }
+  100% {
+    transform: translate3d(var(--p-drift, 14px), -84px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes lantern-sway {
+  0%, 100% {
+    transform: rotate(-1.6deg);
+  }
+  50% {
+    transform: rotate(1.6deg);
+  }
+}
+
+@keyframes lantern-glow {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes water-ripple {
+  0% {
+    transform: scaleX(0.85);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleX(1.05);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scaleX(0.85);
+    opacity: 0.55;
+  }
+}
+
+@keyframes water-drop {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(18px);
+    opacity: 0;
+  }
+}
+
+.animate-gold-dust {
+  animation: gold-dust-float var(--p-duration, 9s) ease-in-out var(--p-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+.animate-lantern-sway {
+  transform-origin: 50% 0%;
+  animation: lantern-sway 5.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-lantern-glow {
+  transform-origin: 50% 50%;
+  animation: lantern-glow 3.6s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-water-ripple {
+  transform-origin: center;
+  animation: water-ripple 2.8s ease-in-out infinite;
+}
+
+.animate-water-drop {
+  animation: water-drop 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gold-dust,
+  .animate-lantern-sway,
+  .animate-lantern-glow,
+  .animate-water-ripple,
+  .animate-water-drop {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

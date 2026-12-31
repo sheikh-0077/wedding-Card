@@ -1,0 +1,6 @@
+{
+  "name": "Kulsum & Nur Alam — Wedding Invitation",
+  "description": "A luxury interactive Islamic digital wedding invitation for Ajijam Kulsum Khatoon and Ajijam Nur Alam Miya, featuring a gold zipper and silk curtain reveal, heart scratch card, live countdown, wedding program, and venue guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
